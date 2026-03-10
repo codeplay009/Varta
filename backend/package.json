@@ -3,6 +3,9 @@
   "version": "1.0.0",
   "description": "Backend API for Varta auth and protected routes",
   "main": "src/server.js",
+  "engines": {
+    "node": "20.x"
+  },
   "scripts": {
     "dev": "nodemon src/server.js",
     "start": "node src/server.js"
